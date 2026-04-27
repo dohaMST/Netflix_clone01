@@ -1,0 +1,44 @@
+.list{
+    width: 100%;
+    margin-top: .7rem;
+    .listTitle{
+        color: white;
+        font-size: 1.5rem;
+        font-weight: 500;
+        margin-left: 3.5rem;
+    }
+    .wrapper{
+        // display: flex;
+        // background-color: red;
+        position: relative;
+        .sliderArrow{
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            margin: auto;
+            width: 3.5rem;
+            height: 100%;
+            background-color: rgba(22, 22, 22, .5);
+            z-index: 99;
+            cursor: pointer;
+
+
+            &.right{
+                right: 0;
+            }
+            &.left{
+                left: 0;
+            }
+        }
+
+
+        .container{
+            display: flex;
+            width: max-content; 
+            margin-top: 10px;
+            margin-left: 3.5rem;
+            transform: translateX(0);
+            transition: all 1s ease;
+        }
+    }
+}

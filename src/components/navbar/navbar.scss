@@ -1,0 +1,142 @@
+@import "../../App.scss";
+
+.navbar{
+    // flex: 1;
+    color: #fff;
+    font-size: 1.2rem;
+    position: fixed;
+    z-index: 99999;
+    top: 0;
+    // background-color: red;
+    background-image: linear-gradient(to top, transparent 0%, rgb(0,0,0,.3) 50%) !important;
+    width: 100%;
+    // height: fit-content;
+    
+    &.scrolled{
+        background-color: var(--main-color);
+        z-index: 99999;
+    }
+    
+    .container{
+        height: 5rem;
+        padding: 0 3.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+        // background: red;
+        #menu-bar{
+            display: none;
+            
+        }
+        label{
+            .label-icon{
+
+                font-size:2.5rem;
+                cursor: pointer;
+                // background-color: red;
+                display: none;
+                @include tablet{
+                    display: initial;
+                }
+            }
+        }
+        .logo{
+            // background-color: rgb(169, 116, 116);
+            // margin-left: -1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            @include mobile{
+                width: 100%;
+
+            }
+            // 
+
+            img{
+                height: 2rem;
+                margin-right:2.8rem ;
+                @include mobile{
+                    margin-right: 1.8rem;
+                    // background-color: red;
+                }
+            }
+        }
+        .left{
+            display: flex;
+            align-items: center;
+            @include tablet{
+                display: none;
+                
+                &.open{
+                    display: flex;
+                    position: absolute;
+                    top: 100%;
+                    // background-color: red;
+                    flex-direction: column;
+                    left: 0;
+                    right: 0;
+                    margin-inline: auto;
+                    z-index: 9999;
+                    background-color: rgba(0, 0, 0, 0.903);
+                }
+            }
+            span{
+                padding: 1.4rem;
+                cursor: pointer;
+                text-transform: capitalize;
+                @include tablet{
+                    width: 100%;
+                    text-align: center;
+                    &:hover{
+                        background: #333;
+                        
+                    }
+                }
+            }
+        }
+        .right{
+            display: flex;
+            align-items: center;
+            @include mobile{
+                display: none;
+            }
+            .icon{
+                margin: 0 1.1rem;
+                cursor: pointer;
+            }
+            span{}
+            img{
+                height: 2.14rem;
+                width: 2.14rem;
+                object-fit: cover;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+            .profile{
+                .options{
+                    display: none;
+                    background-color: var(--main-color);
+                    border-radius: 5px;
+                    overflow: hidden;
+                }
+                span{
+                    padding: 1rem;
+                    cursor: pointer;
+                    &:hover{
+                        background-color: rgb(50, 50, 50);
+                    }
+                }
+                &:hover{
+                    .options{
+
+                        display: flex;
+                        flex-direction: column;
+                        position: absolute;
+                    }
+                }
+            }
+
+        }
+    }
+}
